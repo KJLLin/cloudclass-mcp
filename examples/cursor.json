@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cloudclass": {
+      "command": "node",
+      "args": ["/absolute/path/to/cloudclass-mcp/dist/index.js"],
+      "env": {
+        "CLOUDCLASS_URL": "https://class.example.com",
+        "CLOUDCLASS_TOKEN": "cc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}
