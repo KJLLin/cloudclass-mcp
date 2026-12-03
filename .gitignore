@@ -7,3 +7,5 @@ coverage/
 .DS_Store
 ._*
 !.env.example
+
+*.tgz
